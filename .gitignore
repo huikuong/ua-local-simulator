@@ -1,0 +1,27 @@
+# Local browser state, saves and logs
+simulator/userdata/
+**/browser-profile/
+**/saves/
+**/logs/
+*.log
+*.dmp
+# Credentials and local environment
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+# Development output and historical material
+backups/
+**/backups/
+research/
+**/research/
+node_modules/
+__pycache__/
+*.pyc
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+desktop.ini
